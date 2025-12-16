@@ -1,7 +1,7 @@
 # Convex Optimization Projects (MGT-418)
 
 This repository contains two applied convex optimization assignments completed for  
-**MGT-418: Convex Optimization (EPFL)**.
+[**MGT-418: Convex Optimization (EPFL)**](https://edu.epfl.ch/coursebook/en/convex-optimization-MGT-418).
 
 Each assignment is organized in its own directory and includes the problem statement,
 implementation, and written report.
